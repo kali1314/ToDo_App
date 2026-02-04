@@ -1,0 +1,14 @@
+D:\All about job\CodeCamp by AsthaIT\C# Practice Myself\TaskManagementSystem\bin\Debug\net10.0\TaskManagementSystem.exe
+D:\All about job\CodeCamp by AsthaIT\C# Practice Myself\TaskManagementSystem\bin\Debug\net10.0\TaskManagementSystem.deps.json
+D:\All about job\CodeCamp by AsthaIT\C# Practice Myself\TaskManagementSystem\bin\Debug\net10.0\TaskManagementSystem.runtimeconfig.json
+D:\All about job\CodeCamp by AsthaIT\C# Practice Myself\TaskManagementSystem\bin\Debug\net10.0\TaskManagementSystem.dll
+D:\All about job\CodeCamp by AsthaIT\C# Practice Myself\TaskManagementSystem\bin\Debug\net10.0\TaskManagementSystem.pdb
+D:\All about job\CodeCamp by AsthaIT\C# Practice Myself\TaskManagementSystem\obj\Debug\net10.0\TaskManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\All about job\CodeCamp by AsthaIT\C# Practice Myself\TaskManagementSystem\obj\Debug\net10.0\TaskManagementSystem.AssemblyInfoInputs.cache
+D:\All about job\CodeCamp by AsthaIT\C# Practice Myself\TaskManagementSystem\obj\Debug\net10.0\TaskManagementSystem.AssemblyInfo.cs
+D:\All about job\CodeCamp by AsthaIT\C# Practice Myself\TaskManagementSystem\obj\Debug\net10.0\TaskManagementSystem.csproj.CoreCompileInputs.cache
+D:\All about job\CodeCamp by AsthaIT\C# Practice Myself\TaskManagementSystem\obj\Debug\net10.0\TaskManagementSystem.dll
+D:\All about job\CodeCamp by AsthaIT\C# Practice Myself\TaskManagementSystem\obj\Debug\net10.0\refint\TaskManagementSystem.dll
+D:\All about job\CodeCamp by AsthaIT\C# Practice Myself\TaskManagementSystem\obj\Debug\net10.0\TaskManagementSystem.pdb
+D:\All about job\CodeCamp by AsthaIT\C# Practice Myself\TaskManagementSystem\obj\Debug\net10.0\TaskManagementSystem.genruntimeconfig.cache
+D:\All about job\CodeCamp by AsthaIT\C# Practice Myself\TaskManagementSystem\obj\Debug\net10.0\ref\TaskManagementSystem.dll
